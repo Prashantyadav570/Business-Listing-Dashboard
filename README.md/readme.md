@@ -1,10 +1,26 @@
-# Business Listing Dashboard
+# 📊 Business Listing Dashboard
 
-## Project Overview
+## Overview
 
-This project is a Business Listing Dashboard developed as part of the Data Science Internship assignment.
+This project is a Business Listing Dashboard developed as part of a Data Science Internship assignment.
 
-The application collects business listing data, stores it in a MySQL database, and displays interactive analytics using a React dashboard.
+The application demonstrates the complete data pipeline from collecting business listing data to storing it in a MySQL database, exposing REST APIs using FastAPI, and visualizing the results with a React dashboard.
+
+---
+
+## Features
+
+- Business listing dataset (500 records)
+- CSV import into MySQL
+- FastAPI REST APIs
+- SQLAlchemy ORM
+- MySQL Database
+- React Dashboard
+- Dashboard Summary
+- City-wise Analytics
+- Category-wise Analytics
+- Source-wise Analytics
+- Business Listing Table
 
 ---
 
@@ -19,181 +35,81 @@ The application collects business listing data, stores it in a MySQL database, a
 
 ### Frontend
 - React
+- Vite
 - Axios
-- Bootstrap
 - Recharts
+- Bootstrap
 
----
-
-## Features
-
-- Scrape business listing data
-- Store data in MySQL database
-- REST API using FastAPI
-- Dashboard Summary Cards
-- City-wise Business Analytics
-- Category-wise Business Analytics
-- Business Listings Table
-- CSV Import Support
+### Database
+- MySQL
 
 ---
 
 ## Project Structure
 
 ```
-Business-Listing-Dashboard/
-
-│── backend/
-│   ├── app/
-│   ├── requirements.txt
+Business-Listing-Dashboard
 │
-│── frontend/
-│   ├── src/
-│   ├── package.json
-│
-│── business_listings.csv
-│── README.md
-```
-
----
-
-## Database
-
-Database: MySQL
-
-Table Name:
-
-```
-listing_master
+├── backend
+├── frontend
+├── business_listings.csv
+├── database
+│   └── business_dashboard.sql
+├── README.md
+└── requirements.txt
 ```
 
 ---
 
 ## API Endpoints
 
-| Method | Endpoint | Description |
-|---------|----------|-------------|
-| GET | / | Home API |
-| GET | /all-listings | Get all business listings |
-| GET | /city-wise | Get city-wise business count |
-| GET | /category-wise | Get category-wise business count |
-| GET | /source-wise | Get source-wise business count |
-| GET | /dashboard-summary | Dashboard summary |
-| POST | /insert-listings | Import CSV data into MySQL |
+| Method | Endpoint |
+|---------|----------|
+| GET | /dashboard-summary |
+| GET | /all-listings |
+| GET | /city-wise |
+| GET | /category-wise |
+| GET | /source-wise |
+| POST | /insert-listings |
 
 ---
 
-## Backend Setup
+## Installation
 
-Navigate to the backend folder:
+### Backend
 
 ```bash
 cd backend
-```
-
-Create Virtual Environment:
-
-```bash
-python -m venv venv
-```
-
-Activate Environment (Windows):
-
-```bash
-venv\Scripts\activate
-```
-
-Install dependencies:
-
-```bash
 pip install -r requirements.txt
-```
-
-Run FastAPI:
-
-```bash
 python -m uvicorn app.main:app --reload
 ```
 
-Backend URL:
-
-```
-http://127.0.0.1:8000
-```
-
-Swagger Documentation:
-
-```
-http://127.0.0.1:8000/docs
-```
-
----
-
-## Frontend Setup
-
-Navigate to frontend:
+### Frontend
 
 ```bash
 cd frontend
-```
-
-Install packages:
-
-```bash
 npm install
-```
-
-Run React:
-
-```bash
 npm run dev
 ```
 
-Frontend URL:
-
-```
-http://localhost:5173
-```
-
 ---
 
-## Dashboard Features
+## Learning Outcomes
 
-- Dashboard Summary Cards
-- City-wise Bar Chart
-- Category-wise Pie Chart
-- Business Listings Table
-- Responsive User Interface
+This project helped me learn:
 
----
-
-## CSV Dataset
-
-The project includes:
-
-```
-business_listings.csv
-```
-
-with cleaned business listing data used for importing into the MySQL database.
-
----
-
-## Assignment Note
-
-This project was developed for the Honeybee Digital Data Science Internship assignment.
-
-The dashboard demonstrates:
-
-- Data Collection
-- Data Cleaning
-- Data Storage
-- REST API Development
-- Data Visualization
-- Dashboard Development
+- Web scraping workflow
+- Data cleaning
+- MySQL database design
+- REST API development
+- SQLAlchemy ORM
+- React API integration
+- Dashboard development
 
 ---
 
 ## Author
 
 **Prashant Yadav**
+
+BCA Student | Aspiring Data Analyst / Data Science Enthusiast
