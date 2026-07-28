@@ -1,0 +1,501 @@
+business_name,category,city,address,phone,source
+Bansal Cafe,Cafe,Bangalore,"90/40, Sem Marg, Darbhanga 601757",04934276751,Sample Dataset
+Sant Clothing Store,Clothing Store,Ahmedabad,"H.No. 95, Rattan Marg, Dhanbad-966923",02132924636,Sample Dataset
+Kunda Hospital,Hospital,Pune,"13/699, Devan Road, Hubli–Dharwad-534735",5846517209,Sample Dataset
+Raja Supermarket,Supermarket,Nagpur,"35, Rau Street, Howrah-383222",01436569653,Sample Dataset
+Mannan Furniture,Furniture,Jaipur,"966, Bakshi Nagar, Tezpur-667974",08884643354,Sample Dataset
+Sodhi Bakery,Bakery,Jaipur,"H.No. 176, Guha Chowk, Raebareli-558425",+913340232831,Sample Dataset
+Bhasin Furniture,Furniture,Chennai,"91/64, Bail, Ballia 410082",5242426289,Sample Dataset
+Bail Supermarket,Supermarket,Ahmedabad,"36/069, Grover, Patna 002626",07967706320,Sample Dataset
+Kari Clothing Store,Clothing Store,Ahmedabad,"88, Mukhopadhyay Marg, Madhyamgram-101985",+919757189210,Sample Dataset
+Batta Hospital,Hospital,Nagpur,"120, Varughese Path, Dehradun-942339",+910475071201,Sample Dataset
+Varma Clothing Store,Clothing Store,Chennai,"H.No. 499, Arora Chowk, Agartala 841073",+917599785553,Sample Dataset
+Sethi Hospital,Hospital,Chennai,"H.No. 76, Sarraf Street, Bhiwandi-719256",04218620391,Sample Dataset
+Hora School,School,Pune,"64/54, Acharya, Panipat-985072",+914646618523,Sample Dataset
+Pau Electronics,Electronics,Chennai,"H.No. 09, Nagarajan Nagar, Chandigarh-895943",03512862664,Sample Dataset
+Balasubramanian Restaurant,Restaurant,Pune,"40/59, Mukhopadhyay Marg, Nagpur 729900",+917850733136,Sample Dataset
+Morar Travel Agency,Travel Agency,Mumbai,"722, Ranganathan Ganj, Khammam 488272",01703201938,Sample Dataset
+Patil Gym,Gym,Chennai,"33/929, Dugar Path, Suryapet 992844",3348144893,Sample Dataset
+Tella Electronics,Electronics,Delhi,"77, Sekhon, Dehradun 628668",7515647328,Sample Dataset
+Magar Hospital,Hospital,Surat,"20/63, Prakash, Gulbarga-147078",4911724860,Sample Dataset
+Sama Furniture,Furniture,Hyderabad,"201, Mittal Ganj, Mirzapur-688722",+913875209765,Sample Dataset
+Sarraf Hotel,Hotel,Bangalore,"60, Bajwa Marg, Faridabad 767398",+916619371000,Sample Dataset
+Varghese Furniture,Furniture,Ahmedabad,"151, Sarna Street, Thrissur 494360",00144073375,Sample Dataset
+Kalla Car Service,Car Service,Mumbai,"H.No. 58, Sekhon Chowk, Bhatpara-574738",+912557100070,Sample Dataset
+Prabhakar Hotel,Hotel,Jaipur,"H.No. 33, Bal, Ambattur 382272",09151291829,Sample Dataset
+Mander Medical Store,Medical Store,Jaipur,"70, Dey Path, Anantapuram 636787",+911448453550,Sample Dataset
+Barman Salon,Salon,Jaipur,"06/226, Ganesan Path, Nagercoil-309743",+913140973430,Sample Dataset
+Chander Bakery,Bakery,Hyderabad,"26, Srivastava Path, Amravati 703860",06171211999,Sample Dataset
+Atwal Travel Agency,Travel Agency,Nagpur,"16, Bhakta, Raichur 248312",+911471600578,Sample Dataset
+Baral Car Service,Car Service,Pune,"93/65, Ahluwalia, Korba 253784",05322052128,Sample Dataset
+Mishra Medical Store,Medical Store,Ahmedabad,"04/183, Ganesh Chowk, Haldia 416331",04531369230,Sample Dataset
+Barman Gym,Gym,Pune,"H.No. 95, Luthra Marg, Bulandshahr 436921",+911154527195,Sample Dataset
+Bala Supermarket,Supermarket,Delhi,"H.No. 783, Chana Ganj, Jhansi 944912",06691247306,Sample Dataset
+Pant Gym,Gym,Bangalore,"020, Dara Circle, Vasai-Virar-394333",03846516245,Sample Dataset
+Upadhyay Car Service,Car Service,Hyderabad,"390, Agarwal Zila, Ranchi-871566",01650889818,Sample Dataset
+Bhagat Hotel,Hotel,Chennai,"H.No. 94, Wali Road, Motihari-826658",05864453837,Sample Dataset
+Mand Travel Agency,Travel Agency,Jaipur,"684, Rau Chowk, Thoothukudi 350489",04185758616,Sample Dataset
+Bansal Salon,Salon,Jaipur,"H.No. 678, Setty Circle, Durgapur-071876",+910564330441,Sample Dataset
+Wali School,School,Bangalore,"07, Agate Zila, Faridabad-407995",08703809294,Sample Dataset
+Mandal Travel Agency,Travel Agency,Chennai,"H.No. 101, Shere Marg, Bilaspur-903971",07172054513,Sample Dataset
+Tank Furniture,Furniture,Mumbai,"715, Bose Zila, Gopalpur-313364",4260484362,Sample Dataset
+Banik Travel Agency,Travel Agency,Ahmedabad,"532, Chahal Marg, Vijayawada 038050",+918706432808,Sample Dataset
+Ram Car Service,Car Service,Bangalore,"94/24, Kota Ganj, Bilaspur-693258",8300295005,Sample Dataset
+Lalla Furniture,Furniture,Chennai,"12/045, Desai Street, Silchar 057680",04521136827,Sample Dataset
+Dhingra Electronics,Electronics,Bangalore,"67/68, Parikh Zila, Panihati-588360",+910445411747,Sample Dataset
+Doctor Travel Agency,Travel Agency,Chennai,"H.No. 28, Sethi Street, Karnal-517437",+911389114035,Sample Dataset
+Pandit Electronics,Electronics,Hyderabad,"56, Karnik Road, Hubli–Dharwad-868436",00583034065,Sample Dataset
+Manda Hospital,Hospital,Mumbai,"48/581, Datta Zila, Jamalpur 626622",01430061056,Sample Dataset
+Garde Gym,Gym,Chennai,"H.No. 520, Kaur Chowk, Saharsa 244334",00435874231,Sample Dataset
+Jayaraman Hotel,Hotel,Bangalore,"579, Hayre, Dibrugarh 129637",08593806286,Sample Dataset
+Mand Clothing Store,Clothing Store,Mumbai,"H.No. 034, Gupta Zila, Bhiwandi-551168",+919144559859,Sample Dataset
+Khalsa Cafe,Cafe,Delhi,"37/503, Singh Road, Guwahati-227984",1104816024,Sample Dataset
+Rao Clothing Store,Clothing Store,Hyderabad,"H.No. 011, Chaudhari Zila, Amroha-886639",9233795385,Sample Dataset
+Bose School,School,Mumbai,"60/43, Devi Zila, Mira-Bhayandar 423687",+917678134002,Sample Dataset
+Vasa Hospital,Hospital,Ahmedabad,"530, Krishnan Zila, Tadipatri 252517",+918095861989,Sample Dataset
+Tella Electronics,Electronics,Mumbai,"35/35, Zachariah Nagar, Rewa-316660",+917060671319,Sample Dataset
+Nagy Hotel,Hotel,Mumbai,"61/014, Arya Street, Suryapet 970840",+917586774097,Sample Dataset
+Sharaf Cafe,Cafe,Surat,"96, Chadha Marg, Purnia 393371",00808829516,Sample Dataset
+Savant Hospital,Hospital,Pune,"H.No. 625, Badami Street, Sonipat-863633",03805768684,Sample Dataset
+Magar Clothing Store,Clothing Store,Chennai,"25/736, Salvi Road, Kakinada 823462",+915388838102,Sample Dataset
+Tank Hotel,Hotel,Hyderabad,"31/88, Mallick, Hapur-969514",2380874965,Sample Dataset
+Andra Hotel,Hotel,Mumbai,"28/26, Choudhury, Karnal 150226",+918564721119,Sample Dataset
+Krishnan Restaurant,Restaurant,Surat,"240, Varghese Chowk, Aurangabad 610728",8767766428,Sample Dataset
+Sagar Hotel,Hotel,Surat,"H.No. 80, Kala, Motihari-383848",1970933454,Sample Dataset
+Pillay Car Service,Car Service,Ahmedabad,"54, Menon, Bijapur 921749",05493127705,Sample Dataset
+Ratti Medical Store,Medical Store,Mumbai,"56/34, Mallick Marg, Chennai 537388",1019145332,Sample Dataset
+Ganesan Salon,Salon,Bangalore,"91, Hayre Zila, Mango-204519",4752118893,Sample Dataset
+Wason Supermarket,Supermarket,Jaipur,"807, Nagi Street, Moradabad-518228",+919429233263,Sample Dataset
+Bhasin Furniture,Furniture,Ahmedabad,"H.No. 945, Aggarwal Marg, Mysore-109005",9570581360,Sample Dataset
+Dhar Supermarket,Supermarket,Hyderabad,"H.No. 66, Amble Chowk, Hosur 345877",6659298838,Sample Dataset
+Khurana Car Service,Car Service,Chennai,"H.No. 17, Behl Nagar, Saharsa 459584",+914466551271,Sample Dataset
+Bobal Cafe,Cafe,Surat,"67/74, Bhatnagar Nagar, Sikar-120281",+916091896831,Sample Dataset
+Muni Hospital,Hospital,Nagpur,"H.No. 784, Mahajan Street, Salem-970216",+912271628473,Sample Dataset
+Sharma School,School,Mumbai,"25, Ganesh Chowk, Chittoor 269561",06444168685,Sample Dataset
+Balan Electronics,Electronics,Nagpur,"67, Mody Ganj, Narasaraopet-257764",9119199581,Sample Dataset
+Nath Clothing Store,Clothing Store,Hyderabad,"55, Thakur, Tirupati 494441",04523921838,Sample Dataset
+Sha Hotel,Hotel,Pune,"H.No. 18, Sundaram Nagar, Shahjahanpur 776472",6736365089,Sample Dataset
+Rao Supermarket,Supermarket,Jaipur,"396, Edwin Path, Kollam 302825",3370566997,Sample Dataset
+Soman Furniture,Furniture,Mumbai,"58/33, Mohan Marg, Surendranagar Dudhrej 599457",+911549956022,Sample Dataset
+Aggarwal Medical Store,Medical Store,Delhi,"10/089, Dugar Circle, Solapur 142738",4266974859,Sample Dataset
+Basak Furniture,Furniture,Hyderabad,"183, Nagi Circle, Imphal 920643",07177170759,Sample Dataset
+Kaul Bakery,Bakery,Chennai,"632, Kade, Nangloi Jat 305597",+917797639373,Sample Dataset
+Om Restaurant,Restaurant,Pune,"99, Sachar Circle, Raichur-850020",04476947190,Sample Dataset
+Purohit Furniture,Furniture,Jaipur,"52/259, Zachariah Circle, Kolkata 533430",3964017423,Sample Dataset
+Dasgupta Car Service,Car Service,Delhi,"93/265, Mander, Bilaspur-242289",08318571974,Sample Dataset
+Ramesh Medical Store,Medical Store,Pune,"H.No. 045, Oak Road, Uluberia 302463",+913047952485,Sample Dataset
+Kanda School,School,Jaipur,"087, Kala Nagar, Guntakal-999498",+917332282060,Sample Dataset
+Biswas Salon,Salon,Bangalore,"H.No. 886, Yadav Road, Fatehpur 540753",03416125015,Sample Dataset
+Mallick Gym,Gym,Nagpur,"802, Om Nagar, Bhimavaram 072370",02448200774,Sample Dataset
+Saraf Bakery,Bakery,Chennai,"H.No. 544, Badal Zila, Agartala 807583",0517334485,Sample Dataset
+Mohan Furniture,Furniture,Ahmedabad,"32/371, Thaker Street, Aizawl-124540",03909858285,Sample Dataset
+Bava Cafe,Cafe,Bangalore,"99, Oza Nagar, Bathinda 675413",2280087415,Sample Dataset
+Modi School,School,Delhi,"H.No. 23, Soman Road, Hindupur-679257",+912735941621,Sample Dataset
+Saha Car Service,Car Service,Mumbai,"H.No. 653, Prashad Circle, Malegaon-283273",02119292595,Sample Dataset
+Bhattacharyya Electronics,Electronics,Hyderabad,"H.No. 423, Chowdhury Circle, Gandhinagar 981463",+913270067120,Sample Dataset
+Nadkarni Supermarket,Supermarket,Chennai,"H.No. 779, Chopra Nagar, Mangalore 894663",01875707707,Sample Dataset
+Sur Car Service,Car Service,Bangalore,"H.No. 729, Nagarajan Circle, Korba 443861",+918729348594,Sample Dataset
+Shukla Cafe,Cafe,Bangalore,"H.No. 098, Dhaliwal, Chapra-967781",+915564903616,Sample Dataset
+Gupta Travel Agency,Travel Agency,Hyderabad,"98/325, Tripathi Zila, Avadi 185365",09966285951,Sample Dataset
+Chhabra Gym,Gym,Jaipur,"26/111, Krishna Zila, Surat-384789",+914739990695,Sample Dataset
+Manne Hospital,Hospital,Ahmedabad,"213, Saha Circle, Purnia 878426",4820457902,Sample Dataset
+Lal Hospital,Hospital,Ahmedabad,"73, Sekhon Path, Jaunpur-941118",06375977320,Sample Dataset
+Purohit Gym,Gym,Jaipur,"787, Chandran Path, Raiganj 001619",+918904226420,Sample Dataset
+Oza Bakery,Bakery,Jaipur,"H.No. 594, Panchal Path, Ramgarh 551464",9213064885,Sample Dataset
+Khanna Car Service,Car Service,Ahmedabad,"37/740, Bawa Road, Narasaraopet 839632",4655330092,Sample Dataset
+Sankaran Salon,Salon,Ahmedabad,"62/118, Kapadia Nagar, Ghaziabad-381908",3034818678,Sample Dataset
+Kala Bakery,Bakery,Bangalore,"53, Chander Road, Dhanbad 392061",+918322727853,Sample Dataset
+Barman Hospital,Hospital,Surat,"09/19, Bala Zila, Ballia 247686",+916862598966,Sample Dataset
+Jha Hospital,Hospital,Pune,"H.No. 314, Rau Marg, Sambhal-614044",6846970780,Sample Dataset
+Chawla Supermarket,Supermarket,Ahmedabad,"H.No. 812, Upadhyay Ganj, Bhopal-148273",02300106979,Sample Dataset
+Patil Supermarket,Supermarket,Mumbai,"H.No. 796, Salvi Zila, Madurai 682200",8756002503,Sample Dataset
+Bumb Clothing Store,Clothing Store,Chennai,"41/62, Lalla, Burhanpur 123042",+915709112114,Sample Dataset
+De Salon,Salon,Delhi,"165, Dara Nagar, Serampore 466481",4062504391,Sample Dataset
+Bora Car Service,Car Service,Ahmedabad,"00, Choudhry Nagar, Sagar 560394",+915371876072,Sample Dataset
+Vala Travel Agency,Travel Agency,Pune,"99, Deol Road, Nashik 107876",01100375289,Sample Dataset
+Kanda Gym,Gym,Surat,"H.No. 891, Sridhar Nagar, Dhule-941626",+911266321874,Sample Dataset
+Sule Supermarket,Supermarket,Ahmedabad,"H.No. 52, Dyal Nagar, Guntakal-727129",07700358524,Sample Dataset
+Jhaveri Electronics,Electronics,Ahmedabad,"72/600, Deshpande Chowk, Ghaziabad-791122",02834634446,Sample Dataset
+Tak Car Service,Car Service,Delhi,"69/75, Mukhopadhyay Zila, Durgapur-655832",8213900006,Sample Dataset
+Bhagat Electronics,Electronics,Delhi,"54/36, Chanda, Sambalpur 689143",+916247377396,Sample Dataset
+Sodhi Medical Store,Medical Store,Pune,"51, Narayan Road, Satna-263123",4630187862,Sample Dataset
+Barman Restaurant,Restaurant,Mumbai,"H.No. 813, Vohra Zila, Thoothukudi-010350",01670683861,Sample Dataset
+Samra Bakery,Bakery,Delhi,"472, Tandon, Kavali-231259",1647150054,Sample Dataset
+Murty Travel Agency,Travel Agency,Bangalore,"H.No. 19, Dua Ganj, Jhansi 297786",3615190773,Sample Dataset
+Ranganathan Cafe,Cafe,Nagpur,"H.No. 71, Bhatia Ganj, Proddatur-426589",07688662516,Sample Dataset
+Arora Clothing Store,Clothing Store,Jaipur,"44/55, Rai Ganj, Ahmednagar-267357",+912328678493,Sample Dataset
+Kunda Hotel,Hotel,Surat,"76/61, Puri Street, Kakinada 823806",01095729978,Sample Dataset
+Prashad Cafe,Cafe,Hyderabad,"32/501, Bava Circle, Muzaffarnagar-942931",05943942122,Sample Dataset
+Bakshi Salon,Salon,Bangalore,"39/26, Kade Street, Rajahmundry-049726",9156826777,Sample Dataset
+Dua Salon,Salon,Ahmedabad,"33/320, Kakar Circle, Chennai-185302",+914144621026,Sample Dataset
+Dasgupta Hospital,Hospital,Mumbai,"74, Kurian Street, Narasaraopet-727341",5000562209,Sample Dataset
+Bava Clothing Store,Clothing Store,Delhi,"58/373, Gulati Marg, Jehanabad 197091",0571693736,Sample Dataset
+Kalla Clothing Store,Clothing Store,Nagpur,"H.No. 91, Solanki Circle, Bhusawal-811076",+911012687114,Sample Dataset
+Chaudhari Bakery,Bakery,Pune,"44/39, Suri Nagar, Tinsukia-051747",07001223909,Sample Dataset
+Palan Bakery,Bakery,Bangalore,"76, Maharaj Street, Khora  396078",4877225922,Sample Dataset
+Sibal School,School,Mumbai,"68/71, Shukla Zila, Asansol 218935",02932987000,Sample Dataset
+Iyer Car Service,Car Service,Nagpur,"67/36, Karan Marg, Ludhiana 066524",4743375181,Sample Dataset
+Sidhu Clothing Store,Clothing Store,Surat,"H.No. 412, Mody Chowk, Bhiwandi-935005",0606824228,Sample Dataset
+Rana Medical Store,Medical Store,Nagpur,"76/23, Biswas, Mau-713028",7710071833,Sample Dataset
+Bedi Hotel,Hotel,Nagpur,"H.No. 593, Hora Zila, Tadipatri-877021",0115988598,Sample Dataset
+Gola Restaurant,Restaurant,Bangalore,"H.No. 98, Bawa Street, Hubli–Dharwad-225816",07515084605,Sample Dataset
+Murty Restaurant,Restaurant,Mumbai,"515, Deol Nagar, Amravati 512680",+913524540892,Sample Dataset
+Lal Furniture,Furniture,Nagpur,"39, Issac Nagar, Gandhidham 887965",03600321640,Sample Dataset
+Mishra Furniture,Furniture,Pune,"65, Varughese Chowk, Patna 266240",0361830171,Sample Dataset
+Kota Car Service,Car Service,Delhi,"763, Solanki Zila, Bhind-069582",4259924065,Sample Dataset
+Sundaram School,School,Hyderabad,"802, Batta Zila, Jamshedpur-007687",+917550041606,Sample Dataset
+Jani Bakery,Bakery,Mumbai,"H.No. 23, Setty Ganj, Gangtok 684626",04091129211,Sample Dataset
+Sule Furniture,Furniture,Bangalore,"H.No. 23, Bhat Chowk, Bhavnagar-695046",09282371793,Sample Dataset
+Ramachandran Hospital,Hospital,Bangalore,"28/35, Subramanian Nagar, Delhi 390274",05863856709,Sample Dataset
+Modi Hospital,Hospital,Mumbai,"53, Barad Ganj, Hazaribagh-979170",03545086647,Sample Dataset
+Rai Supermarket,Supermarket,Nagpur,"94/65, Bera Ganj, Ahmednagar 554821",+910993142670,Sample Dataset
+Agarwal Travel Agency,Travel Agency,Jaipur,"56/20, Pai Marg, Avadi 342636",06123135786,Sample Dataset
+Kothari Gym,Gym,Ahmedabad,"42, Nadkarni Nagar, Guna 742774",01916488661,Sample Dataset
+Pingle Restaurant,Restaurant,Pune,"019, Chakraborty Zila, Sasaram 883227",+918283770136,Sample Dataset
+Dyal Medical Store,Medical Store,Surat,"21/62, Shan Road, Durgapur 875141",05603605450,Sample Dataset
+Chakraborty Restaurant,Restaurant,Ahmedabad,"090, Bawa Street, Nizamabad 337295",+918757510350,Sample Dataset
+Kant Car Service,Car Service,Ahmedabad,"73, Hegde, Suryapet-636288",1681960141,Sample Dataset
+Bhat Supermarket,Supermarket,Ahmedabad,"69, Mukherjee Circle, Barasat 921696",01350151811,Sample Dataset
+Agarwal Supermarket,Supermarket,Mumbai,"H.No. 605, Kata, Raipur 429776",06769373617,Sample Dataset
+Sidhu Hospital,Hospital,Delhi,"56/586, Dua Path, Buxar 718285",+917335390672,Sample Dataset
+Subramaniam Gym,Gym,Jaipur,"11/655, Borra, Serampore-647293",+917169692621,Sample Dataset
+Prashad Supermarket,Supermarket,Bangalore,"58/76, Tata, Dindigul-218506",4286941686,Sample Dataset
+Rana Travel Agency,Travel Agency,Pune,"41, Nayar Chowk, Bhavnagar 144915",+919075052807,Sample Dataset
+Kota Clothing Store,Clothing Store,Pune,"H.No. 195, Kanda Marg, Malda 694027",2695405267,Sample Dataset
+Kanda Clothing Store,Clothing Store,Ahmedabad,"05/872, Anne Path, Adoni-318744",+917446325452,Sample Dataset
+Pau Medical Store,Medical Store,Pune,"58, Uppal Marg, Dhanbad-304394",+911447946788,Sample Dataset
+Misra Salon,Salon,Mumbai,"42/75, Babu Path, Dhule 166752",1993001893,Sample Dataset
+Bandi Electronics,Electronics,Ahmedabad,"H.No. 57, Chand Chowk, Bhavnagar 778923",+919386064771,Sample Dataset
+Char Electronics,Electronics,Surat,"235, Taneja Path, Sangli-Miraj & Kupwad-657352",0606452600,Sample Dataset
+Chand Bakery,Bakery,Nagpur,"85/36, Raja Street, Kottayam-873992",+917322357214,Sample Dataset
+Vala Travel Agency,Travel Agency,Bangalore,"23/912, Murty Chowk, Guntakal 081076",+917527176971,Sample Dataset
+Krishnamurthy Electronics,Electronics,Bangalore,"652, Balakrishnan, Mathura 223324",3949395960,Sample Dataset
+Boase Supermarket,Supermarket,Jaipur,"09, Tripathi Street, Ongole-647549",+916611083668,Sample Dataset
+Purohit Salon,Salon,Ahmedabad,"H.No. 06, Chaudhuri Zila, Gorakhpur-873489",+911424835095,Sample Dataset
+Chacko Furniture,Furniture,Bangalore,"H.No. 14, Pathak Marg, Anand-535714",+918603301984,Sample Dataset
+Rattan Car Service,Car Service,Hyderabad,"70/76, Goda Zila, Jalna-983223",+914149559516,Sample Dataset
+Palla Clothing Store,Clothing Store,Mumbai,"H.No. 313, Anne Road, Dibrugarh-457676",+917000330890,Sample Dataset
+Uppal Furniture,Furniture,Delhi,"H.No. 86, Biswas, Kurnool 577169",+917955745536,Sample Dataset
+Bala Clothing Store,Clothing Store,Bangalore,"90/29, Babu Circle, Raiganj-156424",0628993995,Sample Dataset
+Sahni Electronics,Electronics,Jaipur,"96, Dutt, Barasat 509016",09273815822,Sample Dataset
+Bedi Travel Agency,Travel Agency,Pune,"06/25, Naik, Alwar 718754",+918021004025,Sample Dataset
+Acharya Clothing Store,Clothing Store,Delhi,"56, Hayer Ganj, Mehsana 627151",+917417975616,Sample Dataset
+Sankaran Travel Agency,Travel Agency,Pune,"67, Raval Zila, Mango-344803",01050257006,Sample Dataset
+Natarajan Restaurant,Restaurant,Bangalore,"H.No. 46, Sinha Road, Chapra-532626",6015636025,Sample Dataset
+Kunda Furniture,Furniture,Jaipur,"841, Mukhopadhyay Nagar, Proddatur 241216",02112012181,Sample Dataset
+Dubey Medical Store,Medical Store,Jaipur,"H.No. 070, Malhotra Nagar, Mirzapur-734136",06316133605,Sample Dataset
+Raj Car Service,Car Service,Jaipur,"H.No. 577, Dhingra Ganj, Naihati 127189",+914674213536,Sample Dataset
+Chaudhry Clothing Store,Clothing Store,Pune,"167, Sura Nagar, Aurangabad 468672",+910391221506,Sample Dataset
+Minhas Furniture,Furniture,Ahmedabad,"62, Kothari Marg, Ajmer-817768",+911479433396,Sample Dataset
+Ahuja School,School,Chennai,"23/250, Mahal Zila, Loni 446746",02443112862,Sample Dataset
+Jayaraman Restaurant,Restaurant,Hyderabad,"63/23, Sawhney Nagar, Suryapet 503677",5256327144,Sample Dataset
+Natarajan Salon,Salon,Hyderabad,"H.No. 822, Rajan Street, Dibrugarh 726730",05943768993,Sample Dataset
+Comar Furniture,Furniture,Nagpur,"H.No. 32, Lal Ganj, Raiganj-543138",4842076403,Sample Dataset
+Soni Electronics,Electronics,Jaipur,"25/96, Sarma Nagar, Ajmer-796325",01543575403,Sample Dataset
+Chauhan Cafe,Cafe,Delhi,"69/28, Pandya Nagar, Tadipatri 931461",9272168014,Sample Dataset
+Sodhi Electronics,Electronics,Chennai,"H.No. 624, Amble Path, Munger-035372",+910450643124,Sample Dataset
+Dora Supermarket,Supermarket,Mumbai,"H.No. 95, Dave Path, Visakhapatnam-704873",0819477947,Sample Dataset
+Sachdeva Bakery,Bakery,Ahmedabad,"49/80, Chada Path, Sonipat-301198",+911724084944,Sample Dataset
+Sahota School,School,Jaipur,"H.No. 536, Toor Road, Muzaffarpur-943826",01353118222,Sample Dataset
+Andra Supermarket,Supermarket,Jaipur,"H.No. 976, Randhawa Road, Kottayam-733352",8918725643,Sample Dataset
+Murthy Restaurant,Restaurant,Pune,"H.No. 23, Kant, Ludhiana 780481",04046124999,Sample Dataset
+Natarajan Restaurant,Restaurant,Pune,"39/544, Grover Street, Karnal-233312",+916280375747,Sample Dataset
+Shroff Medical Store,Medical Store,Bangalore,"H.No. 95, Bahl, Howrah 931618",07654682668,Sample Dataset
+Hora Salon,Salon,Surat,"H.No. 521, Kumer Zila, Asansol 618411",+915680953129,Sample Dataset
+Ramesh Supermarket,Supermarket,Nagpur,"H.No. 10, Jain Ganj, Madurai-490795",+911742120425,Sample Dataset
+Randhawa Car Service,Car Service,Bangalore,"H.No. 66, Anand Ganj, Rohtak-704177",00430218415,Sample Dataset
+Bali Medical Store,Medical Store,Bangalore,"05/83, Basu Circle, Kharagpur 961833",+914762703298,Sample Dataset
+Sundaram Hotel,Hotel,Pune,"H.No. 898, Anne Path, Kavali-237785",0221874426,Sample Dataset
+Kari Bakery,Bakery,Surat,"78, Lata Road, Suryapet 372231",+913261788665,Sample Dataset
+Sengupta Bakery,Bakery,Ahmedabad,"12/88, Banerjee Chowk, Uluberia-502852",00043851107,Sample Dataset
+Subramanian Hotel,Hotel,Pune,"H.No. 176, Das Road, Tumkur-945267",+917354152757,Sample Dataset
+Bera Medical Store,Medical Store,Mumbai,"26/185, Khosla Chowk, Ongole-486988",07494159326,Sample Dataset
+Ahuja Clothing Store,Clothing Store,Nagpur,"H.No. 289, Subramaniam Ganj, Sikar-484470",+917835842094,Sample Dataset
+Misra Hotel,Hotel,Bangalore,"178, Sankar Zila, Thiruvananthapuram-032527",+917931318643,Sample Dataset
+Talwar Gym,Gym,Delhi,"H.No. 94, Sengupta Nagar, Gudivada 263282",5579170141,Sample Dataset
+Kota Bakery,Bakery,Jaipur,"H.No. 887, Bala Path, Cuttack-547072",0783274522,Sample Dataset
+Parekh Furniture,Furniture,Chennai,"H.No. 41, Ben Chowk, Morbi 661167",+916123313057,Sample Dataset
+Srinivasan Bakery,Bakery,Hyderabad,"93, Varughese Zila, Dibrugarh 519973",0265332315,Sample Dataset
+Rao Medical Store,Medical Store,Nagpur,"120, Gera, Bhagalpur-758148",+916176434457,Sample Dataset
+Radhakrishnan Clothing Store,Clothing Store,Surat,"H.No. 771, Kala Ganj, Moradabad 114118",+917466790829,Sample Dataset
+Ratti Cafe,Cafe,Pune,"03/36, Iyengar Chowk, Chandigarh-565967",+913803506974,Sample Dataset
+Radhakrishnan Travel Agency,Travel Agency,Mumbai,"798, Mishra, Bulandshahr 013208",02349364055,Sample Dataset
+Dara Hotel,Hotel,Mumbai,"21, Bali Circle, Ahmednagar 099676",7587696669,Sample Dataset
+Chahal Medical Store,Medical Store,Nagpur,"52/387, Lata Zila, Kalyan-Dombivli 342578",4211197397,Sample Dataset
+Sagar Car Service,Car Service,Mumbai,"430, Krishnan Road, Pali 972411",4362565279,Sample Dataset
+Iyengar Gym,Gym,Nagpur,"04/88, Balasubramanian Ganj, Bahraich 153851",06443944364,Sample Dataset
+Din Hotel,Hotel,Mumbai,"80, Ghose Chowk, Bhimavaram 399603",02949772137,Sample Dataset
+Mallick School,School,Mumbai,"98/688, Venkataraman Street, Unnao 445418",0541427475,Sample Dataset
+Vig Cafe,Cafe,Mumbai,"H.No. 12, Manne Ganj, Gudivada-812912",0366027188,Sample Dataset
+Deep Electronics,Electronics,Jaipur,"07/362, Mallick Zila, Varanasi-358620",4833700451,Sample Dataset
+Patel Car Service,Car Service,Hyderabad,"22/60, Dugar Nagar, Pune-230004",+914393319425,Sample Dataset
+Mittal School,School,Nagpur,"834, Padmanabhan Nagar, Bhiwani-632240",04255456229,Sample Dataset
+Bhavsar Gym,Gym,Pune,"H.No. 814, Maharaj Ganj, Hospet 378562",8615403259,Sample Dataset
+Agarwal Furniture,Furniture,Nagpur,"71, Baral Road, Sonipat-973918",+911551855599,Sample Dataset
+Patil Supermarket,Supermarket,Surat,"H.No. 794, Chawla Ganj, Nagaon 519457",4419649589,Sample Dataset
+Verma Hotel,Hotel,Mumbai,"H.No. 445, Kumar Ganj, Danapur-299672",05051121555,Sample Dataset
+Rai Electronics,Electronics,Ahmedabad,"11, Ganesan Nagar, Yamunanagar-842907",+914540791180,Sample Dataset
+Raj Medical Store,Medical Store,Pune,"H.No. 36, Shah Chowk, Gangtok-999737",+918389966000,Sample Dataset
+Nadkarni Hospital,Hospital,Chennai,"H.No. 69, Pandey Circle, Allahabad-549801",02776335927,Sample Dataset
+Shere Furniture,Furniture,Mumbai,"60/49, Mohan, Madanapalle-384850",+910208106280,Sample Dataset
+Vohra Gym,Gym,Ahmedabad,"70/344, Bakshi Ganj, Pali 541976",01894565808,Sample Dataset
+Patla Restaurant,Restaurant,Bangalore,"07/25, Mutti Street, Adoni-653821",02369486300,Sample Dataset
+Chanda Medical Store,Medical Store,Bangalore,"H.No. 89, Purohit Path, Ramagundam 341314",01364924764,Sample Dataset
+Rout Furniture,Furniture,Nagpur,"328, Agate, Gudivada-147675",+919228474840,Sample Dataset
+Ganesh Furniture,Furniture,Delhi,"40/09, Dani Nagar, Mau 518133",00578171500,Sample Dataset
+Tella Electronics,Electronics,Ahmedabad,"86/786, Raj Nagar, Navi Mumbai 546115",8473718332,Sample Dataset
+Karpe Hotel,Hotel,Pune,"H.No. 61, Agate Circle, Ahmednagar 837688",01605423960,Sample Dataset
+Uppal Car Service,Car Service,Bangalore,"H.No. 62, Kothari Road, Rampur 118815",+912609287201,Sample Dataset
+Murthy Supermarket,Supermarket,Bangalore,"H.No. 38, Sur Zila, Alappuzha 213647",04412668519,Sample Dataset
+Rau Supermarket,Supermarket,Delhi,"H.No. 87, Choudhury Marg, Medininagar 869546",04626653124,Sample Dataset
+Khalsa Car Service,Car Service,Hyderabad,"H.No. 599, Desai Ganj, Adoni 219812",02696504778,Sample Dataset
+Bhasin Gym,Gym,Bangalore,"H.No. 778, Bora Road, Guwahati-676227",5576011767,Sample Dataset
+Agarwal Medical Store,Medical Store,Surat,"H.No. 305, Sant, Panihati 936194",8212528041,Sample Dataset
+Bhavsar Salon,Salon,Nagpur,"H.No. 61, Pathak Chowk, Shimla-798475",8768851723,Sample Dataset
+Brar Car Service,Car Service,Jaipur,"71, Sabharwal, Kurnool 590842",8895562159,Sample Dataset
+Sahota Electronics,Electronics,Surat,"96, Kaul Path, Anantapur 454045",03686573602,Sample Dataset
+Varghese Salon,Salon,Jaipur,"00/52, Kumer Circle, Ozhukarai 702112",6767606317,Sample Dataset
+Hayer Clothing Store,Clothing Store,Jaipur,"H.No. 29, Hayre Street, Sangli-Miraj & Kupwad 904287",+910583420016,Sample Dataset
+Sura Bakery,Bakery,Pune,"29/97, Rege Road, Tezpur-726516",03434148156,Sample Dataset
+Chaudhuri Supermarket,Supermarket,Delhi,"H.No. 609, Kaur Marg, Bangalore-936710",+912647918253,Sample Dataset
+Deshmukh Hospital,Hospital,Nagpur,"66/85, Hayre Marg, Suryapet 208548",05055265078,Sample Dataset
+Shroff Bakery,Bakery,Surat,"H.No. 796, Trivedi Path, Anand-452356",+915696752558,Sample Dataset
+De Car Service,Car Service,Chennai,"43/12, Kala Street, Orai 345559",+918447303518,Sample Dataset
+Deep Restaurant,Restaurant,Pune,"07/678, Dhawan, Karnal-524094",07560343604,Sample Dataset
+Kumer Hospital,Hospital,Chennai,"04, Parmar Path, Siwan 680730",04129450831,Sample Dataset
+Atwal Hospital,Hospital,Surat,"22/426, Murthy Chowk, Vadodara 512212",02116905156,Sample Dataset
+Seth Electronics,Electronics,Surat,"H.No. 049, Khanna Path, Vellore-344679",5095971941,Sample Dataset
+Baral Hospital,Hospital,Jaipur,"048, Bhatia Zila, Aligarh 967795",6275970656,Sample Dataset
+Bhattacharyya Car Service,Car Service,Mumbai,"H.No. 327, Raja Chowk, Raurkela Industrial Township 324595",6846771762,Sample Dataset
+Basak Salon,Salon,Delhi,"96/30, Prabhakar Circle, Satara-594224",+919477071107,Sample Dataset
+Mukhopadhyay Restaurant,Restaurant,Pune,"H.No. 859, Chandran Zila, Etawah-060164",09418345796,Sample Dataset
+Chopra Electronics,Electronics,Hyderabad,"43/604, Thaker Nagar, Ghaziabad-968460",1972103275,Sample Dataset
+Pandit Car Service,Car Service,Hyderabad,"H.No. 884, Bhargava Chowk, Kanpur 948564",+914295281773,Sample Dataset
+Dhaliwal Medical Store,Medical Store,Mumbai,"35, D’Alia Street, Arrah-698883",01907302241,Sample Dataset
+Pandit Restaurant,Restaurant,Nagpur,"473, Tripathi Path, Karnal 635161",+914975862361,Sample Dataset
+Madan Gym,Gym,Mumbai,"50/962, Kapoor Road, Nadiad-492028",2632898812,Sample Dataset
+Sem Hospital,Hospital,Jaipur,"39/06, Deshpande Ganj, Unnao 892497",02605004764,Sample Dataset
+Boase Supermarket,Supermarket,Delhi,"67/37, Lala Street, Panvel 015468",5273820152,Sample Dataset
+Bir Cafe,Cafe,Nagpur,"76, Sarma, Aurangabad 437453",+911415208666,Sample Dataset
+Sarraf Hotel,Hotel,Ahmedabad,"36/403, Prabhakar Ganj, Hospet-844644",08795230989,Sample Dataset
+Atwal Furniture,Furniture,Mumbai,"H.No. 77, Saha Path, Nizamabad-529653",5797232897,Sample Dataset
+Sur Gym,Gym,Delhi,"06/62, Kumer Street, Saharsa 097098",+911577898698,Sample Dataset
+Menon Cafe,Cafe,Delhi,"H.No. 381, Pillai Marg, Gudivada-455505",04685010902,Sample Dataset
+Varghese Clothing Store,Clothing Store,Chennai,"100, Mangal Circle, Indore 871211",05604102282,Sample Dataset
+Saha Supermarket,Supermarket,Delhi,"950, Srivastava Circle, Buxar-563743",03473057593,Sample Dataset
+Rajan Gym,Gym,Hyderabad,"H.No. 734, Deshpande Circle, Dehri-247851",6396981793,Sample Dataset
+Mandal Bakery,Bakery,Mumbai,"13/18, Bassi, Hosur 764668",+913969472783,Sample Dataset
+Sarin Hotel,Hotel,Ahmedabad,"33, Ahluwalia Path, Shahjahanpur 657643",+918580006284,Sample Dataset
+Vohra Travel Agency,Travel Agency,Jaipur,"10, Saha Ganj, Vijayanagaram 194171",+919638879912,Sample Dataset
+Nagarajan Medical Store,Medical Store,Bangalore,"H.No. 69, Mitra, Bokaro-288420",03847822692,Sample Dataset
+Tandon Car Service,Car Service,Hyderabad,"54, Ravel Marg, Amroha 338888",8738430031,Sample Dataset
+Virk Supermarket,Supermarket,Pune,"H.No. 411, Tank Road, Nadiad-046693",3826090315,Sample Dataset
+Buch Electronics,Electronics,Bangalore,"H.No. 264, Sinha Nagar, Kolhapur 598408",00078693770,Sample Dataset
+Parekh Supermarket,Supermarket,Delhi,"H.No. 04, Wadhwa Ganj, Ramagundam 374322",7943981864,Sample Dataset
+Savant Medical Store,Medical Store,Chennai,"H.No. 037, Nair Street, Jodhpur-687675",3417960401,Sample Dataset
+Bhardwaj Bakery,Bakery,Delhi,"074, Lad Path, Siliguri 986583",0050168801,Sample Dataset
+Singh Gym,Gym,Delhi,"H.No. 14, Tripathi Road, Guna 921452",+919816763832,Sample Dataset
+Luthra Salon,Salon,Hyderabad,"23/91, Jani Street, Khora  424510",1562315042,Sample Dataset
+Jayaraman Travel Agency,Travel Agency,Delhi,"576, Ahuja Chowk, Bhavnagar 244699",7759222258,Sample Dataset
+Bawa Gym,Gym,Pune,"975, Sarkar Street, Moradabad 940328",07943446834,Sample Dataset
+Palan Hospital,Hospital,Ahmedabad,"799, Sagar Ganj, Gorakhpur 581771",05212760007,Sample Dataset
+De Hospital,Hospital,Ahmedabad,"H.No. 552, Basak, Singrauli-073055",3722174283,Sample Dataset
+Rana Salon,Salon,Delhi,"843, Bawa Circle, Ratlam 953326",02940069328,Sample Dataset
+Srivastava School,School,Hyderabad,"820, Solanki Path, Dhule 968709",2244944169,Sample Dataset
+Nanda Cafe,Cafe,Pune,"37/097, Sen Chowk, Rourkela 320331",03815927040,Sample Dataset
+Apte Supermarket,Supermarket,Bangalore,"H.No. 67, Minhas Chowk, Ajmer-796657",+913268664839,Sample Dataset
+Anand Electronics,Electronics,Ahmedabad,"71/517, Bhasin Zila, Vijayawada 310554",+918879962711,Sample Dataset
+Singhal Travel Agency,Travel Agency,Hyderabad,"H.No. 394, Kalla Marg, Karawal Nagar 656688",7193172850,Sample Dataset
+Vora Clothing Store,Clothing Store,Bangalore,"22/43, Sagar Path, Medininagar 964717",09977983777,Sample Dataset
+Kant Salon,Salon,Surat,"91/22, Bumb Marg, Pali-628828",09073379250,Sample Dataset
+Chaudhry Supermarket,Supermarket,Bangalore,"H.No. 94, Rajagopal Zila, Kadapa 820255",3436496620,Sample Dataset
+Malhotra Travel Agency,Travel Agency,Jaipur,"H.No. 203, Handa Street, Mirzapur-402101",+916003690249,Sample Dataset
+Baral Supermarket,Supermarket,Hyderabad,"307, Goel Circle, Aurangabad-907175",05552173811,Sample Dataset
+De Supermarket,Supermarket,Hyderabad,"H.No. 624, Kakar Road, Bongaigaon 728416",03419684601,Sample Dataset
+Bhat Travel Agency,Travel Agency,Jaipur,"18/627, Nair Street, Tadepalligudem-006240",04778964532,Sample Dataset
+Madan Furniture,Furniture,Pune,"32/82, Garg Marg, Kalyan-Dombivli 337460",3176217704,Sample Dataset
+Rajan Salon,Salon,Surat,"H.No. 38, Mukhopadhyay Marg, Nagaon-302189",+910453124344,Sample Dataset
+Magar Gym,Gym,Chennai,"H.No. 069, Shankar, Etawah-137338",6945186191,Sample Dataset
+Chaudry Cafe,Cafe,Bangalore,"H.No. 55, Pillai Ganj, Nizamabad 078868",3691203749,Sample Dataset
+Arya Restaurant,Restaurant,Surat,"H.No. 00, Mann, Muzaffarnagar 204941",+915225829243,Sample Dataset
+Nigam Electronics,Electronics,Mumbai,"H.No. 73, Khurana, Kolhapur-839880",+918733762937,Sample Dataset
+Naidu Furniture,Furniture,Chennai,"68, Gaba Chowk, Bhind-743122",07414232607,Sample Dataset
+Shenoy Cafe,Cafe,Pune,"42/80, Narayanan Street, Mumbai-173592",05335668001,Sample Dataset
+Gera Gym,Gym,Mumbai,"H.No. 72, Edwin Nagar, Gulbarga-141052",07913713080,Sample Dataset
+Magar Gym,Gym,Delhi,"93/002, Sibal Circle, Buxar-207236",+914923113876,Sample Dataset
+Contractor Hospital,Hospital,Delhi,"25/17, Dube Road, Chittoor-051407",04540710469,Sample Dataset
+Dar Furniture,Furniture,Bangalore,"970, Sachdeva Path, Baranagar-861104",01845050845,Sample Dataset
+Badami Furniture,Furniture,Jaipur,"466, Upadhyay Ganj, Bongaigaon-106907",09199768112,Sample Dataset
+Apte Restaurant,Restaurant,Hyderabad,"99/56, Sethi Street, Mangalore-769283",8988599270,Sample Dataset
+Ahluwalia School,School,Ahmedabad,"38/73, Kade Marg, Pali 956883",+915826994301,Sample Dataset
+Subramaniam Cafe,Cafe,Mumbai,"26/485, Seshadri Chowk, Chandigarh-586033",06555429254,Sample Dataset
+Bora Clothing Store,Clothing Store,Pune,"89, Lad Path, Jammu-703147",08423560515,Sample Dataset
+Sandhu Medical Store,Medical Store,Hyderabad,"50/415, Sarma Zila, Bhubaneswar 076903",+915890821102,Sample Dataset
+Sheth Gym,Gym,Nagpur,"H.No. 382, Rao Zila, Barasat-899841",5240064501,Sample Dataset
+Munshi Medical Store,Medical Store,Hyderabad,"97, Mital Ganj, Bidhannagar 542096",4963061215,Sample Dataset
+Muni Hotel,Hotel,Pune,"67/829, Khanna Zila, Aligarh 017660",0471565958,Sample Dataset
+Saran Medical Store,Medical Store,Jaipur,"H.No. 391, Cheema Circle, Shahjahanpur 975636",5962822100,Sample Dataset
+Mishra Salon,Salon,Delhi,"993, Basak, Gorakhpur-879555",07058078256,Sample Dataset
+Sharaf Supermarket,Supermarket,Ahmedabad,"77/135, D’Alia Zila, Panipat-415685",+916988200193,Sample Dataset
+Cheema Cafe,Cafe,Jaipur,"65/008, Bali Nagar, Durgapur 660341",03704237825,Sample Dataset
+Ravi Hospital,Hospital,Ahmedabad,"87/01, Goel Marg, Yamunanagar-371640",+918866030740,Sample Dataset
+Kala Hospital,Hospital,Nagpur,"48, Ahluwalia Road, Latur-151877",+912908412298,Sample Dataset
+Sibal Bakery,Bakery,Jaipur,"87/72, Kala, Srinagar-686649",08078514144,Sample Dataset
+Sanghvi Medical Store,Medical Store,Nagpur,"298, Ben, Dhanbad-489811",08810612142,Sample Dataset
+Gopal Travel Agency,Travel Agency,Chennai,"16/26, Dar Chowk, Pudukkottai 050597",+918235853412,Sample Dataset
+Pandya Medical Store,Medical Store,Delhi,"158, Kulkarni Marg, Tumkur 269131",+913509781027,Sample Dataset
+Pathak Gym,Gym,Hyderabad,"95/012, Sani Street, Mysore 929394",+912363363544,Sample Dataset
+Raju Hotel,Hotel,Surat,"45, Wagle Marg, Siliguri-555103",05417778975,Sample Dataset
+Sibal Electronics,Electronics,Surat,"91, Ratti, Gudivada-915283",03282956189,Sample Dataset
+Chana School,School,Bangalore,"68, Trivedi Road, Dewas 100890",2113146819,Sample Dataset
+Morar Car Service,Car Service,Surat,"H.No. 74, Narasimhan Circle, Danapur-250493",+919029549311,Sample Dataset
+Guha Travel Agency,Travel Agency,Chennai,"61, Vyas Chowk, Baranagar 347202",6907081263,Sample Dataset
+Vohra Cafe,Cafe,Surat,"154, Bahl Path, Mira-Bhayandar-776698",8783777025,Sample Dataset
+Prakash Salon,Salon,Chennai,"H.No. 23, Kari Road, Kamarhati-911918",4291393545,Sample Dataset
+De Cafe,Cafe,Hyderabad,"66, Warrior Circle, Mysore-327536",08402883799,Sample Dataset
+Bedi Restaurant,Restaurant,Hyderabad,"53/999, Rajagopalan Circle, Pimpri-Chinchwad 749251",+915397271591,Sample Dataset
+Modi Bakery,Bakery,Surat,"230, Narang Street, Raurkela Industrial Township-996698",5709936419,Sample Dataset
+Rajagopalan Cafe,Cafe,Ahmedabad,"H.No. 54, Kannan Path, Anand 381139",3170676433,Sample Dataset
+Ganguly Furniture,Furniture,Mumbai,"98/75, Parekh Zila, Bareilly 689413",06165431393,Sample Dataset
+Agrawal Travel Agency,Travel Agency,Nagpur,"46, Ahluwalia Path, Tiruppur-537945",4257155483,Sample Dataset
+Deo Clothing Store,Clothing Store,Hyderabad,"12/91, Narula Nagar, Hindupur 575970",+919694320267,Sample Dataset
+Chakraborty Bakery,Bakery,Ahmedabad,"26/12, Dyal Marg, Ludhiana 595427",+914257551362,Sample Dataset
+Wali Medical Store,Medical Store,Pune,"H.No. 53, Chakrabarti Chowk, Yamunanagar 311180",9453626416,Sample Dataset
+Reddy Car Service,Car Service,Delhi,"04, Sami, Panchkula-566823",+911018050951,Sample Dataset
+Rajan Travel Agency,Travel Agency,Chennai,"49, Pant Road, Ballia 803080",07875723129,Sample Dataset
+Prabhu Car Service,Car Service,Surat,"30, Din Road, Gulbarga 520273",2813293242,Sample Dataset
+Sachdev School,School,Ahmedabad,"97/59, Bawa Marg, Giridih 611862",1318027144,Sample Dataset
+Bhalla Hotel,Hotel,Jaipur,"80/77, Panchal Ganj, Ratlam 146746",+918241588338,Sample Dataset
+Bhakta Gym,Gym,Jaipur,"H.No. 01, Kalla, Udupi 862505",1122091284,Sample Dataset
+Sankar Car Service,Car Service,Chennai,"936, Ravi Path, Jalna-196197",+915181758479,Sample Dataset
+Dasgupta Travel Agency,Travel Agency,Jaipur,"89/410, Tailor Chowk, Rohtak 620115",8955726274,Sample Dataset
+Parmer Restaurant,Restaurant,Surat,"908, Bhandari Nagar, Thrissur 837526",3624292574,Sample Dataset
+Natt Furniture,Furniture,Ahmedabad,"H.No. 277, Grover Chowk, Nagpur-486213",2784845993,Sample Dataset
+Bhatnagar Gym,Gym,Bangalore,"468, Dua Street, Bhilai-725416",8311596848,Sample Dataset
+Bhardwaj Gym,Gym,Hyderabad,"545, Kulkarni Nagar, Sirsa 201707",02079018596,Sample Dataset
+Sastry Supermarket,Supermarket,Surat,"H.No. 559, Mittal Street, Bangalore-610505",5928527513,Sample Dataset
+Warrior Bakery,Bakery,Jaipur,"23, Bora, Anantapuram 028836",8550495041,Sample Dataset
+Cheema Clothing Store,Clothing Store,Delhi,"H.No. 100, Desai Circle, Karawal Nagar-176277",06178347034,Sample Dataset
+Thaker Salon,Salon,Hyderabad,"40, Mallick Circle, Berhampore-799722",03196763188,Sample Dataset
+Zacharia Gym,Gym,Jaipur,"82/14, Patil Street, Vadodara-040972",02573027062,Sample Dataset
+Sachdeva Restaurant,Restaurant,Surat,"H.No. 755, Dewan, Udupi-773715",0442594260,Sample Dataset
+Sodhi Clothing Store,Clothing Store,Bangalore,"H.No. 98, Khare, Thiruvananthapuram-634612",+917435596603,Sample Dataset
+Bawa Furniture,Furniture,Ahmedabad,"26/142, Grover Chowk, New Delhi-827719",8257273564,Sample Dataset
+Mukhopadhyay Bakery,Bakery,Jaipur,"H.No. 87, Ahluwalia Zila, Kolhapur 298346",4909942421,Sample Dataset
+Chandran Gym,Gym,Bangalore,"20/779, Ghosh Nagar, Surendranagar Dudhrej-645813",+916943186349,Sample Dataset
+Raghavan Car Service,Car Service,Mumbai,"080, Upadhyay Chowk, Thanjavur-707538",+916259083783,Sample Dataset
+Mishra Salon,Salon,Hyderabad,"808, Thaman Nagar, Fatehpur 213269",03373860987,Sample Dataset
+Sarraf Clothing Store,Clothing Store,Surat,"58/74, Rama Path, Katihar-020223",+915265618421,Sample Dataset
+Gera Restaurant,Restaurant,Nagpur,"H.No. 61, Dayal, Ratlam-286672",00534196903,Sample Dataset
+Ahluwalia Supermarket,Supermarket,Pune,"36/42, Sarraf Street, Chapra 097551",06782890557,Sample Dataset
+Suri Restaurant,Restaurant,Jaipur,"702, Mahal, Kakinada 803122",7105424094,Sample Dataset
+Soman Salon,Salon,Hyderabad,"H.No. 83, Samra Ganj, Ghaziabad-901713",01184077747,Sample Dataset
+Savant Electronics,Electronics,Delhi,"41/578, Ganesan Street, Jamnagar-012586",1870831790,Sample Dataset
+Om Hotel,Hotel,Surat,"91/09, Sami Circle, Mysore-127930",+912732409799,Sample Dataset
+Bassi Car Service,Car Service,Bangalore,"H.No. 449, Munshi Marg, Nagaon 249581",02838290372,Sample Dataset
+Yogi Supermarket,Supermarket,Jaipur,"52, Loke, Dhanbad 249734",6379532572,Sample Dataset
+Chandra School,School,Delhi,"H.No. 65, Koshy Zila, Warangal-507316",+912966582117,Sample Dataset
+Dutt Hospital,Hospital,Pune,"H.No. 558, Bal Ganj, Rohtak 558335",02338983890,Sample Dataset
+Bora Hotel,Hotel,Mumbai,"60/67, Arora Path, Phagwara-897070",00104811667,Sample Dataset
+Hora School,School,Jaipur,"194, Gill Street, Shahjahanpur 296238",00842275388,Sample Dataset
+Narula Electronics,Electronics,Jaipur,"51/780, Nagy Street, Coimbatore-518797",04589003145,Sample Dataset
+Chacko Clothing Store,Clothing Store,Jaipur,"15, Dhawan Zila, Shimoga-151448",+918973029281,Sample Dataset
+Pandey Salon,Salon,Pune,"503, Yogi Circle, Kakinada 834149",7937905952,Sample Dataset
+Nadkarni Supermarket,Supermarket,Pune,"10/819, Raju Circle, Sagar 506428",01894423419,Sample Dataset
+Gala Bakery,Bakery,Jaipur,"01/43, Narula Zila, Ahmedabad-631145",4180800162,Sample Dataset
+Grewal Bakery,Bakery,Hyderabad,"42/26, Muni Circle, Sangli-Miraj & Kupwad-497156",09675631041,Sample Dataset
+Sen Gym,Gym,Delhi,"H.No. 63, Chanda Nagar, Kumbakonam 974203",+912694411259,Sample Dataset
+Parikh Hospital,Hospital,Chennai,"50/40, Chaudhari, Nangloi Jat-933382",0091211213,Sample Dataset
+Gole Bakery,Bakery,Delhi,"H.No. 896, Gara Chowk, Tinsukia-913148",+918250340423,Sample Dataset
+Karpe School,School,Delhi,"H.No. 58, Sridhar Road, Aligarh-763935",09492190092,Sample Dataset
+Sankaran Furniture,Furniture,Chennai,"H.No. 92, Baral Marg, Baranagar-703789",+919521463543,Sample Dataset
+Pandey Travel Agency,Travel Agency,Ahmedabad,"30/154, Dhingra Circle, Thanjavur-036832",+913908163159,Sample Dataset
+Singhal Hotel,Hotel,Mumbai,"07, Patil, Raipur 399637",9446805688,Sample Dataset
+Arora Salon,Salon,Nagpur,"920, Bali Path, Dhanbad 306357",8827979086,Sample Dataset
+Kohli Travel Agency,Travel Agency,Hyderabad,"65, Lad Chowk, Dibrugarh 375751",6397866473,Sample Dataset
+Swaminathan Clothing Store,Clothing Store,Mumbai,"772, Saini Marg, Jabalpur 409186",06762518125,Sample Dataset
+Ram Furniture,Furniture,Surat,"H.No. 029, Savant, Mumbai 481193",+912078305372,Sample Dataset
+Gole Gym,Gym,Surat,"H.No. 678, Krish Zila, Ulhasnagar-266992",2466824745,Sample Dataset
+Ganesh Salon,Salon,Mumbai,"H.No. 159, Borra Street, Delhi 186993",06549479803,Sample Dataset
+Sengupta Medical Store,Medical Store,Chennai,"H.No. 76, Sanghvi Street, Rohtak-769348",01132897707,Sample Dataset
+Dara Clothing Store,Clothing Store,Nagpur,"786, Dhawan Path, Patiala 086695",1984793664,Sample Dataset
+Pau Salon,Salon,Surat,"34, Vasa Street, Raebareli 377176",+913640424452,Sample Dataset
+Palla Restaurant,Restaurant,Delhi,"81, Subramaniam Zila, Karawal Nagar 480623",+912471021538,Sample Dataset
+Devan Salon,Salon,Jaipur,"25/09, Shere Road, Dhule-914636",+912554159919,Sample Dataset
+Bedi Restaurant,Restaurant,Jaipur,"58/48, Chatterjee, Ongole 110064",06415451960,Sample Dataset
+Thaman Car Service,Car Service,Pune,"62/66, Mukherjee Chowk, Rajkot 998082",4550016270,Sample Dataset
+Amble Electronics,Electronics,Delhi,"H.No. 90, Dewan Road, Giridih-953214",8935511853,Sample Dataset
+Kala Cafe,Cafe,Pune,"66/61, Loke, Vijayanagaram-739560",2231721822,Sample Dataset
+Devi Electronics,Electronics,Pune,"18/29, Issac Path, Jamalpur 043322",+915965873839,Sample Dataset
+Chawla School,School,Pune,"H.No. 29, Tandon Path, Danapur 809022",0678788922,Sample Dataset
+Dora Clothing Store,Clothing Store,Bangalore,"H.No. 60, Pandit, Hyderabad-451898",03878018108,Sample Dataset
+Dhar Cafe,Cafe,Pune,"634, Sachdev Circle, Malda-894737",06627830782,Sample Dataset
+Gola Supermarket,Supermarket,Nagpur,"51/62, Gera Street, Ahmednagar-597313",+919176097514,Sample Dataset
+Bakshi Supermarket,Supermarket,Bangalore,"69, Sem Nagar, Chandigarh 117557",02899054728,Sample Dataset
+Krishnan Restaurant,Restaurant,Pune,"46/62, Seth Circle, Shimla-490824",07014428913,Sample Dataset
+Kara Cafe,Cafe,Hyderabad,"24/357, Dewan Ganj, Udaipur 138033",0512290021,Sample Dataset
+Sathe Car Service,Car Service,Delhi,"54/85, Dayal Chowk, Nizamabad 561194",07280469223,Sample Dataset
+Chakraborty Gym,Gym,Surat,"88/937, Bhatti Marg, Thiruvananthapuram-452189",8483834696,Sample Dataset
+Chacko Hotel,Hotel,Pune,"74/847, Zacharia, Pune 943187",7275067532,Sample Dataset
+Sharaf Salon,Salon,Mumbai,"H.No. 878, Sankar Nagar, Katni 605309",4128151763,Sample Dataset
+Ramakrishnan Furniture,Furniture,Bangalore,"369, Karan Ganj, Panihati 391743",9454073694,Sample Dataset
+Agrawal Medical Store,Medical Store,Surat,"H.No. 804, Sarkar Road, Dharmavaram-692268",9363700577,Sample Dataset
+Kumar Electronics,Electronics,Ahmedabad,"567, Agarwal Nagar, Panihati-187368",+919219467048,Sample Dataset
+Ganguly Furniture,Furniture,Nagpur,"340, Barad, Amaravati-751082",+918268638741,Sample Dataset
+Handa School,School,Mumbai,"H.No. 256, Patil Path, Alwar-973818",01021263830,Sample Dataset
+Badami Furniture,Furniture,Ahmedabad,"H.No. 979, Luthra Zila, Kishanganj-740070",09315939609,Sample Dataset
+Deo Electronics,Electronics,Jaipur,"H.No. 439, Bhat Ganj, Pune-176970",00527959502,Sample Dataset
+Batra Medical Store,Medical Store,Jaipur,"59, Chahal, Amritsar 960733",04737366334,Sample Dataset
+Sood Salon,Salon,Delhi,"02/784, Ganesan Street, Panchkula-130156",+914017561757,Sample Dataset
+Golla Bakery,Bakery,Pune,"89/597, Nori Street, Shahjahanpur 401078",3651279054,Sample Dataset
+Basak Furniture,Furniture,Chennai,"H.No. 880, Solanki Circle, Bilaspur-464463",+913247550873,Sample Dataset
+Halder Cafe,Cafe,Pune,"H.No. 687, Kapoor Road, Jalgaon-639224",08670769839,Sample Dataset
+Sheth Supermarket,Supermarket,Ahmedabad,"476, Hegde Marg, Kozhikode-467847",+912133891587,Sample Dataset
+Brahmbhatt Restaurant,Restaurant,Hyderabad,"76, Grover, Bellary 519123",+913389299227,Sample Dataset
+Bajwa Supermarket,Supermarket,Hyderabad,"H.No. 38, Nagar Zila, Guntakal 936188",+911262932555,Sample Dataset
+Hayre Supermarket,Supermarket,Pune,"764, Guha Road, Tirupati 339403",+912417184076,Sample Dataset
+Choudhury Bakery,Bakery,Hyderabad,"12/387, Date Marg, Guntakal 401287",+919443061666,Sample Dataset
+Bava School,School,Jaipur,"04, Magar Nagar, Alappuzha-989784",08346267446,Sample Dataset
+Kapadia Furniture,Furniture,Ahmedabad,"H.No. 87, Mann Road, Kavali 597583",0718305161,Sample Dataset
+Sibal Supermarket,Supermarket,Chennai,"H.No. 944, Rege Street, Giridih 187490",+911513339852,Sample Dataset
+Bhattacharyya Supermarket,Supermarket,Pune,"H.No. 46, Iyer Marg, Gorakhpur 194727",03846003806,Sample Dataset
+Swaminathan Electronics,Electronics,Ahmedabad,"392, Kuruvilla Marg, Ozhukarai 014571",+918305689933,Sample Dataset
+Setty Hotel,Hotel,Nagpur,"H.No. 18, Dalal Circle, Udupi 755489",05910497015,Sample Dataset
+Shan Salon,Salon,Mumbai,"55/01, Srinivasan Street, Karawal Nagar-245229",05250042843,Sample Dataset
+Mangal Supermarket,Supermarket,Pune,"637, Sandhu Chowk, Burhanpur 892927",+915800200380,Sample Dataset
+Sunder Travel Agency,Travel Agency,Ahmedabad,"H.No. 542, Prabhu Road, Vasai-Virar 017188",8049244803,Sample Dataset
+Deep Cafe,Cafe,Nagpur,"25/95, Bir Path, Ranchi 797983",+916545003164,Sample Dataset
+Warrior Electronics,Electronics,Bangalore,"73/90, Palla Ganj, Ahmedabad-149681",6591502052,Sample Dataset
+Kannan Restaurant,Restaurant,Chennai,"36/390, Chaudhuri Marg, Dharmavaram-877753",0447990865,Sample Dataset
+Menon Electronics,Electronics,Jaipur,"H.No. 85, Badal Zila, Orai 176733",+911831165768,Sample Dataset
+Swaminathan Clothing Store,Clothing Store,Pune,"66/31, Talwar, Sri Ganganagar-543705",+918143604954,Sample Dataset
+Oommen Electronics,Electronics,Jaipur,"30/448, Doctor Ganj, Firozabad 973621",+914641807552,Sample Dataset
+Boase Clothing Store,Clothing Store,Bangalore,"78/873, Kata Marg, Mysore-353248",+917793193865,Sample Dataset
+Gulati Medical Store,Medical Store,Surat,"H.No. 15, Munshi Circle, Anand-050729",01780100083,Sample Dataset
+Nagarajan Salon,Salon,Bangalore,"512, Wali Path, Tirupati-194179",6262402339,Sample Dataset
+Sethi Electronics,Electronics,Ahmedabad,"H.No. 20, Andra, Ballia-511148",09043458148,Sample Dataset
+Sha Cafe,Cafe,Pune,"47/34, Menon Chowk, Begusarai-417872",+912949452004,Sample Dataset
+Bhalla Electronics,Electronics,Jaipur,"26/030, Wable Road, Bhilwara 105570",+912888174399,Sample Dataset
+Hayer Travel Agency,Travel Agency,Surat,"H.No. 797, Deshmukh Marg, Bidhannagar-500369",4628320744,Sample Dataset
+Barad Bakery,Bakery,Delhi,"23/986, Borah Road, Thiruvananthapuram-419555",+911171943442,Sample Dataset
+Narula Clothing Store,Clothing Store,Bangalore,"00/64, Balan Chowk, Junagadh 880804",8263869583,Sample Dataset
+Chowdhury Restaurant,Restaurant,Surat,"92/951, Chaudhuri Chowk, Maheshtala 291300",9615357409,Sample Dataset
+Sekhon Bakery,Bakery,Jaipur,"96, Ramachandran Path, Mathura 679335",01965418074,Sample Dataset
+Kale Bakery,Bakery,Nagpur,"H.No. 37, Sama Street, Mehsana 390501",7988248793,Sample Dataset
+Chandra Furniture,Furniture,Pune,"H.No. 935, Loke, Barasat 364846",08757683347,Sample Dataset
+Merchant Gym,Gym,Bangalore,"99, Dalal Circle, Raurkela Industrial Township 733959",7446370541,Sample Dataset
+Amble Travel Agency,Travel Agency,Ahmedabad,"H.No. 381, Chaudhary Ganj, Khandwa-132977",05498011009,Sample Dataset
+Sahota Furniture,Furniture,Nagpur,"13/83, Zacharia Zila, Amroha 763307",+917814823013,Sample Dataset
+Datta Car Service,Car Service,Ahmedabad,"H.No. 204, Bera Marg, Nagaon 995287",+910983059845,Sample Dataset
+Varkey Clothing Store,Clothing Store,Nagpur,"46, Chowdhury Chowk, Danapur-868739",06371458919,Sample Dataset
+Biswas Medical Store,Medical Store,Nagpur,"27/41, Gole Chowk, Aurangabad 015794",0809005143,Sample Dataset
+Kaul Hotel,Hotel,Delhi,"99, Walia Nagar, Baranagar-407875",+917369997869,Sample Dataset
+Swaminathan Gym,Gym,Nagpur,"36/88, Kari Nagar, Gulbarga 544728",07981292985,Sample Dataset
+Pandya Cafe,Cafe,Chennai,"690, Sundaram Chowk, Agra-737690",07497297947,Sample Dataset
+Sunder Salon,Salon,Bangalore,"H.No. 385, Desai Chowk, Allahabad-179952",5540700412,Sample Dataset
+Modi Cafe,Cafe,Hyderabad,"50/261, Wali Street, Barasat 987275",+919755683516,Sample Dataset
+Manne Salon,Salon,Jaipur,"H.No. 72, Gala, Kirari Suleman Nagar 082818",8244430032,Sample Dataset
+Raghavan School,School,Chennai,"42, Muni Street, Tiruvottiyur-444067",+917861969359,Sample Dataset
+Oommen Cafe,Cafe,Hyderabad,"72, Salvi Path, Danapur-880258",01169741774,Sample Dataset
+Sabharwal School,School,Mumbai,"32, Zacharia Ganj, Jehanabad 555644",05233387971,Sample Dataset
+Mahajan School,School,Hyderabad,"399, Batra Ganj, Thane-310255",01793949161,Sample Dataset
