@@ -1,18 +1,24 @@
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
 # Python
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+*.py[cod]
 venv/
-.env
+.venv/
 
-# React
+# Node / React
 node_modules/
 dist/
 
-# VS Code
+# IDE
 .vscode/
+.idea/
 
-# OS Files
+# OS files
 .DS_Store
 Thumbs.db
+

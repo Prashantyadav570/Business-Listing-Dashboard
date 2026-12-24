@@ -18,6 +18,7 @@ created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 #select data
 SELECT * FROM listing_master;
 
+DESCRIBE listing_master;
 
 
 
